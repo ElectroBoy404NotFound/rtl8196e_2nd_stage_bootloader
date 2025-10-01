@@ -21,7 +21,7 @@ SRC_DIR := src
 OBJ_DIR := obj
 BIN_DIR := bin
 
-STAGE1_DIR := ../custom_bootloader
+STAGE1_DIR := ../rtl8196e_stage1_bootloader
 
 # Targets
 TARGET_BIN      := $(BIN_DIR)/fw.bin

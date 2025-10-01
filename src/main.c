@@ -13,6 +13,8 @@ void put_char(char c) {
 }
 
 int cmain(void) {
+    *UART_BASE = ((unsigned int) 'a') << 24;
+
     put_char(0x0A);
     put_char(0x0D);
     put_char(0x40);

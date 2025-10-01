@@ -23,5 +23,5 @@ SECTIONS {
     }
 
     . = ALIGN(4);
-    _stack_top = 0x80900000;
+    _stack_top = 0x80105F68;
 }
